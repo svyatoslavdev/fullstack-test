@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    image: knowledge-base-manager
+    container_name: knowledge-base-manager
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+    restart: unless-stopped
